@@ -1,0 +1,273 @@
+{
+  "resumes": [
+    {
+      "id": "ef56",
+      "personalData": {
+        "name": "Rose ",
+        "jobTitle": "mern developer",
+        "location": "kochi",
+        "email": "rosemariyaharvin2002@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "btech",
+        "college": "gecpkd",
+        "university": "ktu",
+        "year": "2024"
+      },
+      "experience": {
+        "jobRole": "intern",
+        "company": "luminar",
+        "location": "kochi",
+        "duration": "6"
+      },
+      "skills": [
+        "JavaScript",
+        "React",
+        "Angular"
+      ],
+      "summary": "aspiring mern stack developer"
+    },
+    {
+      "id": "ded3",
+      "personalData": {
+        "name": "Roshan",
+        "jobTitle": "electrical eng",
+        "location": "kochi",
+        "email": "rosammah17@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "cme",
+        "college": "uc",
+        "university": "mg",
+        "year": "2026"
+      },
+      "experience": {
+        "jobRole": "job",
+        "company": "rose",
+        "location": "kochi",
+        "duration": "2"
+      },
+      "skills": [
+        "HTML",
+        "Java"
+      ],
+      "summary": "jhshjcvsc"
+    },
+    {
+      "id": "46f0",
+      "personalData": {
+        "name": "rose",
+        "jobTitle": "intern",
+        "location": "",
+        "email": "rosammah17@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "gec",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "mern intern",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript",
+        "HTML"
+      ],
+      "summary": "blhhh"
+    },
+    {
+      "id": "25da",
+      "personalData": {
+        "name": "rose",
+        "jobTitle": "",
+        "location": "",
+        "email": "rosammah17@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "HTML"
+      ],
+      "summary": "dddd"
+    },
+    {
+      "id": "b69d",
+      "personalData": {
+        "name": "rose",
+        "jobTitle": "",
+        "location": "",
+        "email": "rosammah17@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "btrch",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "lum",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript"
+      ],
+      "summary": "blhhh\n"
+    },
+    {
+      "id": "0ffd",
+      "personalData": {
+        "name": "rose",
+        "jobTitle": "",
+        "location": "",
+        "email": "rosemariyaharvin2002@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "mern",
+        "college": "gec",
+        "university": "ktu",
+        "year": "2024"
+      },
+      "experience": {
+        "jobRole": "job",
+        "company": "lum",
+        "location": "ekm",
+        "duration": "4"
+      },
+      "skills": [
+        "HTML",
+        "JavaScript",
+        "DotNet"
+      ],
+      "summary": "summary"
+    },
+    {
+      "id": "736e",
+      "personalData": {
+        "name": "",
+        "jobTitle": "",
+        "location": "",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    }
+  ],
+  "history": [
+    {
+      "id": "97f2",
+      "personalData": {
+        "name": "rose",
+        "jobTitle": "intern",
+        "location": "",
+        "email": "rosammah17@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "gec",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobRole": "mern intern",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript",
+        "HTML"
+      ],
+      "summary": "blhhh"
+    },
+    {
+      "id": "f2ea",
+      "personalData": {
+        "name": "rose",
+        "jobTitle": "intern",
+        "location": "",
+        "email": "rosemariyaharvin2002@gmail.com",
+        "phoneNumber": "91886900000",
+        "github": "rose",
+        "linkedIn": "rose",
+        "portfolio": "rose"
+      },
+      "education": {
+        "course": "mern",
+        "college": "gec",
+        "university": "ktu",
+        "year": "2024"
+      },
+      "experience": {
+        "jobRole": "job",
+        "company": "lum",
+        "location": "ekm",
+        "duration": "4"
+      },
+      "skills": [
+        "HTML",
+        "JavaScript"
+      ],
+      "summary": "summary"
+    }
+  ]
+}
